@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99bd284232e29a14698e5f9d00845e06, type: 3}
+  m_Name: Carrot
+  m_EditorClassIdentifier: Assembly-CSharp::CropSO
+  cropType: 3
+  cropPrefab: {fileID: 4868857422852397234, guid: 6fb999848a42348459c3d362f43d385a, type: 3}
+  cropStatsData:
+  - cropIcon: {fileID: 21300000, guid: 4c86a3610a8cd1a4ea61e4149e104db5, type: 3}
+    cropColor: {r: 1, g: 1, b: 1, a: 1}
+    growthTime: 2
+    yieldAmount: 1
+    sellPrice: 1
+  - cropIcon: {fileID: 21300000, guid: beeb4c1a57f285148a04e131ae6fd510, type: 3}
+    cropColor: {r: 1, g: 1, b: 1, a: 1}
+    growthTime: 3
+    yieldAmount: 2
+    sellPrice: 2
+  - cropIcon: {fileID: 21300000, guid: 3f4477c24fdb20248bd98ef633906d4a, type: 3}
+    cropColor: {r: 1, g: 1, b: 1, a: 1}
+    growthTime: 4
+    yieldAmount: 4
+    sellPrice: 5
